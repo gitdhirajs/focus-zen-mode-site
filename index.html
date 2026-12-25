@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus Zen Mode — Cozy Study Timer for Windows</title>
+    <style>
+      :root {
+        --bg: #0f0f21;
+        --card: rgba(24, 25, 51, 0.82);
+        --text: #f6f4ff;
+        --muted: #b8b6d0;
+        --accent: #ffb38a;
+        --border: rgba(255, 255, 255, 0.12);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: radial-gradient(circle at top, #281d46 0%, var(--bg) 60%);
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 20px;
+      }
+      .hero {
+        max-width: 760px;
+        width: 100%;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 28px;
+        padding: 44px;
+        text-align: center;
+        box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+      }
+      .logo {
+        width: 76px;
+        height: 76px;
+        border-radius: 20px;
+        margin: 0 auto 18px;
+        display: block;
+        box-shadow: 0 12px 32px rgba(255, 179, 138, 0.25);
+      }
+      .badge {
+        display: inline-block;
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--accent);
+        background: rgba(255, 179, 138, 0.14);
+        border: 1px solid rgba(255, 179, 138, 0.35);
+        margin-bottom: 14px;
+      }
+      h1 { margin: 0 0 12px; font-size: 38px; letter-spacing: -0.03em; }
+      p { color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 580px; margin: 0 auto 28px; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 12px;
+        margin-bottom: 30px;
+        text-align: left;
+      }
+      .tile {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 16px;
+        font-size: 14px;
+      }
+      .tile strong { display: block; color: var(--text); margin-bottom: 4px; }
+      .tile span { color: var(--muted); font-size: 13px; line-height: 1.45; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+      a.btn, span.btn {
+        padding: 12px 22px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 14px;
+        text-decoration: none;
+        transition: transform 150ms ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      a.btn:hover { transform: translateY(-1px); }
+      .primary { background: linear-gradient(135deg, #ffb38a, #ffe9d2); color: #131222; }
+      .secondary { background: rgba(255, 255, 255, 0.08); color: #fff; border: 1px solid var(--border); }
+      .footer { margin-top: 26px; font-size: 12px; color: #8c8aa8; }
+    </style>
+  </head>
+  <body>
+    <main class="hero">
+      <img src="./icon.png" alt="Focus Zen Mode icon" class="logo" />
+      <div class="badge">Windows PC App · Free · No Ads</div>
+      <h1>Focus Zen Mode</h1>
+      <p>
+        A calm, hand-painted study timer for students and late-night deep work—featuring
+        cozy watercolor scenes, live synthesized ambient sounds, adorable companions,
+        Focus Analytics, Notion &amp; Excel export, and automatic <strong>Discord Rich Presence</strong>.
+      </p>
+
+      <div class="grid">
+        <div class="tile">
+          <strong>Watercolor Night Scenes</strong>
+          <span>Seoul Night Café, Tokyo Library, Rainy Night Train &amp; Snowy Loft with live rain, snow &amp; dust motes.</span>
+        </div>
+        <div class="tile">
+          <strong>Ambient Sound Mixer</strong>
+          <span>Soft Rain, Ocean Waves, Thunder, Brown &amp; Pink Noise, Fireplace, Vinyl Hiss &amp; Night Train.</span>
+        </div>
+        <div class="tile">
+          <strong>Study Companions</strong>
+          <span>Persian Cat, Moon Cat, Calico Cat, Shiba Pup &amp; Golden Pup—quiet during Focus, cozy on Breaks.</span>
+        </div>
+        <div class="tile">
+          <strong>Discord Rich Presence</strong>
+          <span>Automatically shares your study scene &amp; live timer in Study Together servers—zero setup needed.</span>
+        </div>
+        <div class="tile">
+          <strong>Focus Analytics &amp; Quests</strong>
+          <span>Daily goal, streaks, 28-day heatmap, peak hours, Excel (.xlsx) export &amp; optional Notion sync.</span>
+        </div>
+        <div class="tile">
+          <strong>100% Private &amp; Free</strong>
+          <span>Zero ads, zero accounts, zero tracking. Your study history stays strictly on your PC.</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <!-- Swap href with your live Microsoft Store link once published! -->
+        <span class="btn primary">Coming Soon on Microsoft Store</span>
+        <a class="btn secondary" href="./privacy.html">Privacy Policy</a>
+        <a class="btn secondary" href="https://github.com/gitdhirajs/focus-zen-mode-site/issues">Feedback &amp; Support</a>
+      </div>
+
+      <div class="footer">© 2026 Focus Zen Mode · Built for calm studying</div>
+    </main>
+  </body>
+</html>

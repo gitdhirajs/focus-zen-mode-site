@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Focus Zen Mode</title>
+    <style>
+      :root {
+        --bg: #0f0f21;
+        --card: #181933;
+        --text: #f3f1ff;
+        --muted: #b4b2cc;
+        --accent: #ffb38a;
+        --border: rgba(255, 255, 255, 0.12);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: radial-gradient(circle at top, #1f1a3c 0%, var(--bg) 55%);
+        color: var(--text);
+        line-height: 1.65;
+        min-height: 100vh;
+        padding: 40px 20px;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 36px;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+      h1 { margin-top: 0; font-size: 28px; letter-spacing: -0.02em; }
+      h2 { font-size: 18px; color: var(--accent); margin-top: 28px; }
+      p, li { color: var(--muted); font-size: 15px; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .meta { font-size: 13px; color: #8c8aa8; margin-bottom: 24px; }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Privacy Policy — Focus Zen Mode</h1>
+      <p class="meta">Last updated: December 26, 2026</p>
+
+      <p>
+        <strong>Focus Zen Mode</strong> is a cozy desktop study timer designed with privacy first.
+        We do not require accounts, do not display third-party ads, and do not collect, sell, or
+        upload your personal data to external servers.
+      </p>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>
+        Your timer preferences, sound mixer levels, study tasks ("Today's Quests"), focus history,
+        and streak counts are stored strictly locally on your device using local application storage.
+        We never have access to this data.
+      </p>
+
+      <h2>2. Optional Discord Rich Presence</h2>
+      <p>
+        If Discord Rich Presence is enabled (toggleable anytime in Settings),
+        Focus Zen Mode communicates locally with your installed Discord desktop client over local
+        IPC solely to display your current study scene, timer countdown, and (only if you opt in)
+        your pinned quest title on your Discord profile activity. You can disable this feature or
+        hide your task name at any time inside Settings. Discord's handling of activity status is
+        governed by Discord's own Privacy Policy.
+      </p>
+
+      <h2>3. Optional Notion Integration</h2>
+      <p>
+        If you choose to connect Notion inside Settings, your Notion integration token and target
+        page/database ID are stored exclusively on your device. Requests go directly from your PC
+        to Notion's official API only when you click Share or enable auto-sync.
+      </p>
+
+      <h2>4. Internet Usage &amp; External Fonts</h2>
+      <p>
+        Ambient soundscapes and focus chimes are generated locally in real time using the Web Audio
+        API—no remote audio streaming servers are required. The app may load web typography assets
+        (such as Google Fonts) over standard HTTPS connections when online.
+      </p>
+
+      <h2>5. Analytics, Ads &amp; Tracking</h2>
+      <p>
+        Focus Zen Mode does <strong>not</strong> include advertising SDKs, behavioral tracking,
+        or third-party analytics services.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Because Focus Zen Mode does not collect personal information from any users, it is safe for
+        students of all ages.
+      </p>
+
+      <h2>7. Changes &amp; Contact</h2>
+      <p>
+        If we update this policy for future versions of Focus Zen Mode, the updated version will be
+        posted on this page. For questions, bug reports, or support, please open an issue on
+        <a href="https://github.com/gitdhirajs/focus-zen-mode-site/issues">our support page</a>.
+      </p>
+    </main>
+  </body>
+</html>
